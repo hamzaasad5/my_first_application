@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "647551885336",
+    "project_id": "elderly-assistance-1",
+    "storage_bucket": "elderly-assistance-1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:647551885336:android:4344f34e488ce9de66e36d",
+        "android_client_info": {
+          "package_name": "com.example.my_first_application"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD3Grpg9YHB5te12lGKU9wpAkHBqQNiir8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
